@@ -9,7 +9,7 @@ A **feature map** tells the next agent which user journeys a change can affect, 
 Open the project you want to migrate in your coding agent. Give it the following assignment. The agent needs access to this skill and its two linked templates, plus a writable Git checkout of your project. If it works offline, give it a local copy of the [skill directory](skills/migrate-verification) and substitute its path for the URL.
 
 ```text
-Use the migration skill at https://github.com/ruslanovich/verification-skill-example/blob/e153b41446616869133fc798198280190a8d7cd7/skills/migrate-verification/SKILL.md and its linked templates.
+Use the migration skill at https://github.com/ruslanovich/feature-map-migration/blob/e153b41446616869133fc798198280190a8d7cd7/skills/migrate-verification/SKILL.md and its linked templates.
 Migrate this entire project to scenario-based verification on a separate branch.
 Inspect the product, build its feature map, check that the tests detect the failures they claim to cover, and connect the map to the instructions agents already use.
 Give me the branch, the evidence, any unresolved product decisions, and instructions for trying or undoing the migration. Leave adoption to me.
