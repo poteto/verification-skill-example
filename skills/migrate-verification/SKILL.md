@@ -17,7 +17,7 @@ Locate the verification entry points, CI selectors, fixtures, build profiles, an
 
 Follow actors and outcomes across the product docs, acceptance criteria, public entry points, contracts, and operational procedures. Cross-check the inventory against routes, clients, background jobs, persistence, integration adapters, and existing tests. Include only surfaces the project actually has. For a library, for example, the public API may be the entire user interface.
 
-Walk back from each documented promise and supported entry point to the inventory. This catches omissions a review of the inventory alone will miss. A full migration accounts for each discovered area with a card or an explicit gap. Link the authority for each expected outcome. If sources disagree, record the competing expectations, the behavior observed, and the decision needed. Continue independent areas.
+Walk back from each documented promise and supported entry point to the inventory. This catches omissions a review of the inventory alone will miss. A full migration accounts for each discovered area with a card or an explicit gap. Link the authority for each expected outcome. If sources disagree or leave an outcome unspecified, record what the system does today, which expectation needs a product decision, and any competing interpretations. Keep that question open while migrating the other areas.
 
 ## Build the map and wire it into daily work
 
